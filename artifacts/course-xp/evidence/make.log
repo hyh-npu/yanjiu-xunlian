@@ -1,0 +1,45 @@
+[1/3] compiling mil1553_core...
+compat.cpp
+words.cpp
+data.cpp
+serial_frame.cpp
+tcp.cpp
+serial_port.cpp
+win32_serial_port.cpp
+sim_bus.cpp
+mch_sim.cpp
+app_support.cpp
+Generating Code...
+[2/3] creating static library...
+[3/3] linking console node programs...
+sim_bus_main.cpp
+adc_node_main.cpp
+ins_node_main.cpp
+mc_node_main.cpp
+bc_node_main.cpp
+mfd_node_main.cpp
+Building MFC views...
+nav_view.cpp
+Build complete: build\bin
+test_core.cpp
+test_mch.cpp
+Tests built: build\bin\mil1553_tests.exe and build\bin\mch_api_tests.exe
+all mil1553 core tests passed
+core=0 
+all MCH API tests passed
+api=0 
+compat.cpp
+words.cpp
+data.cpp
+serial_frame.cpp
+tcp.cpp
+serial_port.cpp
+win32_serial_port.cpp
+sim_bus.cpp
+app_support.cpp
+Generating Code...
+adc_node_main.cpp
+ins_node_main.cpp
+mc_node_main.cpp
+bc_node_main.cpp
+Vendor SDK compile/link check complete: vendor\bin\*_vendor.exe

@@ -1,0 +1,24 @@
+Checking TCP ports...
+Port check OK: TCP port(s) free.
+Port check OK: TCP port(s) free.
+Starting sim_bus on 127.0.0.1:55553 ...
+started sim_bus.exe (pid 660)
+Starting adc_node ...
+started adc_node.exe (pid 1348)
+Starting ins_node ...
+started ins_node.exe (pid 1124)
+Starting mc_node ...
+started mc_node.exe (pid 1884)
+Starting mfd_node ...
+started mfd_node.exe (pid 176)
+Starting bc_node ...
+started bc_node.exe (pid 396)
+
+All six nodes were started.
+
+started nav_view.exe (pid 644)
+started nav_view.exe (pid 288)
+started nav_view.exe (pid 1940)
+started nav_view.exe (pid 1976)
+started nav_view.exe (pid 412)
+Use stop.bat to close this simulation.

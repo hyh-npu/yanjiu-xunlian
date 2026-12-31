@@ -1,0 +1,6 @@
+[BC] connected to MFD serial (tcp) 127.0.0.1:55554
+[BC] seq=10 wp=23 flags=1 dist=135.71 brg=79.83 | pitch=2.45 roll=10.64 hdg=200.80 speed=461.74 lat=34.26 lon=108.95
+[BC] seq=20 wp=23 flags=1 dist=140.71 brg=90.40 | pitch=3.09 roll=11.92 hdg=207.12 speed=464.87 lat=34.26 lon=108.96
+[BC] seq=30 wp=23 flags=1 dist=145.62 brg=100.30 | pitch=3.57 roll=11.64 hdg=212.80 speed=467.31 lat=34.26 lon=108.96
+[BC] seq=40 wp=23 flags=1 dist=150.07 brg=108.76 | pitch=3.88 roll=9.83 hdg=217.88 speed=469.02 lat=34.26 lon=108.96
+[BC] seq=50 wp=23 flags=1 dist=154.68 brg=116.84 | pitch=4.00 roll=6.76 hdg=222.13 speed=469.89 lat=34.26 lon=108.96

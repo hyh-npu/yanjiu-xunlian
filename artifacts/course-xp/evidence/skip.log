@@ -1,0 +1,22 @@
+Checking TCP ports...
+Port check OK: TCP port(s) free.
+Port check OK: TCP port(s) free.
+Starting sim_bus on 127.0.0.1:55553 ...
+started sim_bus.exe (pid 992)
+Starting adc_node ...
+started adc_node.exe (pid 1408)
+Starting mc_node ...
+started mc_node.exe (pid 956)
+Starting mfd_node ...
+started mfd_node.exe (pid 1380)
+Starting bc_node ...
+started bc_node.exe (pid 1652)
+
+Started all nodes except role: ins
+Start your own INS (RT2, bus 127.0.0.1:55553, subaddress 1, 12 words) in another window.
+
+started nav_view.exe (pid 396)
+started nav_view.exe (pid 368)
+started nav_view.exe (pid 1928)
+started nav_view.exe (pid 1060)
+Use stop.bat to close this simulation.

@@ -1,0 +1,7 @@
+[BC] connected to MFD serial (com) COM1
+[BC] seq=10 wp=23 flags=1 dist=135.68 brg=79.77 | pitch=2.46 roll=10.64 hdg=200.83 speed=461.75 lat=34.26 lon=108.95
+[BC] seq=20 wp=23 flags=1 dist=140.75 brg=90.48 | pitch=3.09 roll=11.92 hdg=207.15 speed=464.88 lat=34.26 lon=108.96
+[BC] seq=30 wp=23 flags=1 dist=145.60 brg=100.26 | pitch=3.55 roll=11.68 hdg=212.59 speed=467.23 lat=34.26 lon=108.96
+[BC] seq=40 wp=23 flags=1 dist=150.04 brg=108.72 | pitch=3.87 roll=9.95 hdg=217.64 speed=468.95 lat=34.26 lon=108.96
+[BC] seq=50 wp=23 flags=1 dist=154.47 brg=116.49 | pitch=4.00 roll=6.95 hdg=221.92 speed=469.86 lat=34.26 lon=108.96
+[BC] seq=60 wp=23 flags=1 dist=158.69 brg=123.12 | pitch=3.93 roll=2.98 hdg=225.40 speed=469.91 lat=34.26 lon=108.96

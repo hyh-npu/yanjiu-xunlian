@@ -1,0 +1,5 @@
+test_core.cpp
+LINK : warning LNK4089: all references to "KERNEL32.dll" discarded by /OPT:REF
+LINK : warning LNK4089: all references to "WS2_32.dll" discarded by /OPT:REF
+test_mch.cpp
+Tests built: build\bin\mil1553_tests.exe and build\bin\mch_api_tests.exe

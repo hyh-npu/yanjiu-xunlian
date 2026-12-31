@@ -1,0 +1,5 @@
+adc_node_main.cpp
+ins_node_main.cpp
+mc_node_main.cpp
+bc_node_main.cpp
+Vendor SDK compile/link check complete: build\bin\*_vendor.exe
